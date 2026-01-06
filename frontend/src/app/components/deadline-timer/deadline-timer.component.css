@@ -1,0 +1,42 @@
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  border: 1px solid #e4e7ec;
+  border-radius: 12px;
+  background: #f9fafb;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+}
+
+.countdown-text {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  font-size: 1.3rem;
+  color: #1f2937;
+}
+
+.label {
+  font-weight: 500;
+  color: #374151;
+}
+
+.seconds {
+  font-weight: 700;
+  color: #1159c0;
+  font-size: 1.6rem;
+}
+
+.loading {
+  font-size: 1.1rem;
+  color: #555;
+  font-style: italic;
+}
+
+.error {
+  font-size: 1.1rem;
+  color: #c62828;
+  font-weight: 600;
+}
+

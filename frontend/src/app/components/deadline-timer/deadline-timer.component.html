@@ -1,12 +1,12 @@
 <div class="countdown-container">
   @if (isLoading) {
-    <div class="loading">Loading deadline...</div>
+    <div class="loading">Talking to the server…</div>
   } @else if (error) {
     <div class="error">{{ error }}</div>
   } @else {
     <div class="countdown-text">
-      Seconds left to deadline: <span class="seconds">{{ secondsLeft }}</span>
+      <span class="label">Seconds until the deadline:</span>
+      <span class="seconds">{{ secondsLeft }}</span>
     </div>
   }
 </div>
-

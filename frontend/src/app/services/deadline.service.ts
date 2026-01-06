@@ -5,11 +5,6 @@ import { Observable } from 'rxjs';
 export interface DeadlineResponse {
   secondsLeft: number;
 }
-
-/**
- * Service to fetch deadline data from the API.
- * Calls the backend API endpoint /api/deadline
- */
 @Injectable({
   providedIn: 'root'
 })
